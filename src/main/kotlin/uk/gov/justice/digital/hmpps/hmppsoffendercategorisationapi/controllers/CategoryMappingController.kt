@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.RestController
 import uk.gov.justice.digital.hmpps.hmppsoffendercategorisationapi.config.ErrorResponse
+import uk.gov.justice.digital.hmpps.hmppsoffendercategorisationapi.model.response.CategoryCode
 import uk.gov.justice.digital.hmpps.hmppsoffendercategorisationapi.model.response.CategoryCodeMapping
 
 @RestController
@@ -60,21 +61,21 @@ class CategoryMappingController {
     ),
   )
   fun getCategoryMappings(): List<CategoryCodeMapping> = listOf(
-    CategoryCodeMapping(code = "A", displayText = "Cat A"),
-    CategoryCodeMapping(code = "B", displayText = "Category B"),
-    CategoryCodeMapping(code = "C", displayText = "Category C"),
-    CategoryCodeMapping(code = "D", displayText = "Open"),
-    CategoryCodeMapping(code = "E", displayText = "Cat A Ex"),
-    CategoryCodeMapping(code = "H", displayText = "Cat A Hi"),
-    CategoryCodeMapping(code = "I", displayText = "YOI closed"),
-    CategoryCodeMapping(code = "J", displayText = "YOI open"),
-    CategoryCodeMapping(code = "P", displayText = "Prov A"),
-    CategoryCodeMapping(code = "Q", displayText = "Female restricted"),
-    CategoryCodeMapping(code = "R", displayText = "Female closed"),
-    CategoryCodeMapping(code = "T", displayText = "Female open"),
-    CategoryCodeMapping(code = "U", displayText = "Unsentenced"),
-    CategoryCodeMapping(code = "V", displayText = "YOI Restricted"),
-    CategoryCodeMapping(code = "X", displayText = "X"),
-    CategoryCodeMapping(code = "Z", displayText = "Unclass"),
+    CategoryCodeMapping(code = CategoryCode.A, displayText = "Cat A"),
+    CategoryCodeMapping(code = CategoryCode.B, displayText = "Category B"),
+    CategoryCodeMapping(code = CategoryCode.C, displayText = "Category C"),
+    CategoryCodeMapping(code = CategoryCode.D, displayText = "Open"),
+    CategoryCodeMapping(code = CategoryCode.E, displayText = "Cat A Ex"),
+    CategoryCodeMapping(code = CategoryCode.H, displayText = "Cat A Hi"),
+    CategoryCodeMapping(code = CategoryCode.I, displayText = "YOI closed"),
+    CategoryCodeMapping(code = CategoryCode.J, displayText = "YOI open"),
+    CategoryCodeMapping(code = CategoryCode.P, displayText = "Prov A"),
+    CategoryCodeMapping(code = CategoryCode.Q, displayText = "Female restricted"),
+    CategoryCodeMapping(code = CategoryCode.R, displayText = "Female closed"),
+    CategoryCodeMapping(code = CategoryCode.T, displayText = "Female open"),
+    CategoryCodeMapping(code = CategoryCode.U, displayText = "Unsentenced"),
+    CategoryCodeMapping(code = CategoryCode.V, displayText = "YOI Restricted"),
+    CategoryCodeMapping(code = CategoryCode.X, displayText = "X"),
+    CategoryCodeMapping(code = CategoryCode.Z, displayText = "Unclass"),
   )
 }
